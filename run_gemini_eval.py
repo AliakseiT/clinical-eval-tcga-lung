@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Real-model demo: validate + compare two Gemini models on the TCGA-LUAD pack.
 
 Runs `gemini_compare` (gemini-2.5-flash vs gemini-3.5-flash) via Google's
