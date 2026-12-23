@@ -2,8 +2,8 @@ Data licence for the committed casebank
 ========================================
 
 This notice covers the DATA in this repository, as distinct from its code and
-authored content (which are licensed under the GNU Affero General Public
-License v3.0 or later — see the LICENSE file).
+authored content (which are licensed under the Apache License,
+Version 2.0 — see the LICENSE file).
 
 Covered files
 -------------
@@ -55,4 +55,4 @@ Attribution
 
 Everything else in this repository (ingest and run scripts, pack YAMLs, the
 rubric, authored prose, promoted V&V records) is covered by the LICENSE file
-(AGPL-3.0-or-later), not by this data licence.
+(Apache-2.0), not by this data licence.

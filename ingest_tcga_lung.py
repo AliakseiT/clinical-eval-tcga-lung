@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Build the tcga-lung casebank from public, de-identified TCGA-LUAD data.
 
 This is a *recipe*: it fetches real report text at run time and writes cases

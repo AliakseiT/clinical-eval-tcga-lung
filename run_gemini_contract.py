@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Extract the input contract from a REAL model (gemini-2.5-flash) on TCGA-LUAD.
 
 Runs the `gemini_contract` battery (ablation + format) so the information-value

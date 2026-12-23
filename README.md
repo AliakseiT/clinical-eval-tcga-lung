@@ -185,7 +185,7 @@ that would make it meaningful.
 ## Licensing
 
 - **Code and authored content** (ingest/run scripts, pack YAMLs, rubric, prose,
-  promoted V&V records): **AGPL-3.0-or-later**, same license as the
+  promoted V&V records): **Apache-2.0**, same license as the
   [validrig](https://github.com/AliakseiT/validrig) engine — full text in
   [`LICENSE`](LICENSE).
 - **Casebank data** (`pack/casebank/cases/*.json`): a derived database under
